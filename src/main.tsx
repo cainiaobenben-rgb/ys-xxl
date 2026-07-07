@@ -302,7 +302,7 @@ function App() {
         <header className="top-bar">
           <div>
             <p className="eyebrow">Fan Match Prototype</p>
-            <h1>提瓦特消消乐</h1>
+            <h1>原神消消乐</h1>
           </div>
           <div className="controls">
             <button className="icon-button" type="button" onClick={() => setPaused((value) => !value)} title="暂停/继续">
